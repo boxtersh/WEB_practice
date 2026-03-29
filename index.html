@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HW_JS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+        <h1>Introduction to javascript</h1>
+        <h3>Task N1</h3>
+        <div class="row_task_1">
+            <input id="input_1">
+            <button onclick="outputInputField()">Узнай что ты ввел!</button>
+        </div>
+    </div>
+
+    <div>
+        <h3>Task N2</h3>
+        <div class="row_task_1">
+            <input id="input_2">
+            <button onclick="replaceText(this)">Замени на текст из поля</button>
+        </div>
+    </div>
+
+    <div>
+        <h3>Task N3</h3>
+        <ol id="ol">
+            <li>Элемент</li>
+            <li>Элемент</li>
+            <li>Элемент</li>
+            <li>Элемент</li>
+            <li>Элемент</li>
+            <li>Элемент</li>
+        </ol>
+        <span>Замени цвет текста списка на <button id="btn_1" onclick="replaceTextColorRed()">Красный</button></span><br />
+        <span>Замени цвет текста списка на <button id="btn_2" onclick="replaceTextColorGreen()">Зеленый</button></span>
+    </div>
+
+    <h1>Самостоятельная работа</h1>
+    <h3>Task N1</h3>
+    <p>Введи число в поле и получи его квадрат</p>
+    <div class="row_task_1">
+        <input id="input_3">
+        <button onclick="squareNumber()">Число в квадрате!</button>
+    </div>
+
+    <h3>Task N2</h3>
+    <p>Нажми на кнопку и поменяй значения в полях между собой</p>
+    <div class="row_task_1">
+        <input id="input_4">
+        <input id="input_5">
+        <button onclick="replaceInput()">Поменяй</button>
+    </div>
+
+    <h3>Task N3</h3>
+    <p>Поле №1</p>
+    <input id="input_6">
+    <button onclick="btn_6()">Блок поля №2</button><br />
+    <p>Поле №2</p>
+    <input id="input_7">
+    <button onclick="btn_7()">Блок поля №1</button>
+
+    <h3>Task N4</h3>
+    <div id="square">
+        <h2 id="heading"></h2>
+    </div>
+
+    <h3>Task N5</h3>
+    <div class="square_2">
+        <img id="imgTask5" src="/image/img_1.png">
+    </div>
+    <span>Создай анимацию нажимая кнопку</span>
+    <button id="btnTask5">Анимация</button>
+
+    <h3>Task N6</h3>
+    <p>Добавьте заметку в список дел</p>
+    <input id="inputTask6" placeholder="Создайте заметку">
+    <button id="btnTask6">добавить</button>
+    <ul id="ulTask6"></ul>
+
+    <h3>Task N7</h3>
+    <input id="inputTask7">
+    <button id="btnTask7">+</button>
+
+    <h3>Task N8</h3>
+    <button id="btnTask8">Стереть</button>
+    <ol>
+        <li>Поле</li>
+        <li>Поле</li>
+        <li>Поле</li>
+    </ol>
+
+    <h3>Task N9</h3>
+    <ul id="ulTask9">
+        <li>Пункт 1</li>
+        <li>Пункт 2</li>
+        <li>Пункт 3</li>
+        <li>Пункт 4</li>
+        <li>Пункт 5</li>
+        <li>Пункт 6</li>
+    </ul>
+
+    <script src="script.js"></script>
+</body>
+</html>
