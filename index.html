@@ -3,104 +3,119 @@
 <head>
     <meta charset="UTF-8">
     <title>HW_JS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div>
-        <h1>Introduction to javascript</h1>
-        <h3>Task N1</h3>
-        <div class="row_task_1">
-            <input id="input_1">
-            <button onclick="outputInputField()">Узнай что ты ввел!</button>
-        </div>
+    <div class="task1">
+        <h1>Практика 1</h1>
+        <br>
+        <h3>Задание N1</h3>
+        <p id="pTask1">Создайте абзац с текстом и кнопку. При нажатии на кнопку текст абзаца должен измениться на
+            другой.
+        </p>
+        <button type="button" class="btn btn-dark">black & blue</button>
     </div>
+    <br>
 
-    <div>
-        <h3>Task N2</h3>
-        <div class="row_task_1">
-            <input id="input_2">
-            <button onclick="replaceText(this)">Замени на текст из поля</button>
-        </div>
+    <div class="task2">
+        <h3>Задание N2</h3>
+        <input id="inputTask2" type="text" placeholder="Поле после нажатия кнопки - очистится!">
+        <button type="button" class="btn btn-info">Очистить поле</button>
     </div>
+    <br>
 
-    <div>
-        <h3>Task N3</h3>
-        <ol id="ol">
-            <li>Элемент</li>
-            <li>Элемент</li>
-            <li>Элемент</li>
-            <li>Элемент</li>
-            <li>Элемент</li>
-            <li>Элемент</li>
-        </ol>
-        <span>Замени цвет текста списка на <button id="btn_1" onclick="replaceTextColorRed()">Красный</button></span><br />
-        <span>Замени цвет текста списка на <button id="btn_2" onclick="replaceTextColorGreen()">Зеленый</button></span>
+    <div class="task3">
+        <h3>Задание N3</h3>
+        <input id="inputTask3" type="text" placeholder="Перенести в абзац!">
+        <button type="button" class="btn btn-success">Абзац</button>
+        <br>
+        <p></p>
     </div>
+    <br>
 
-    <h1>Самостоятельная работа</h1>
-    <h3>Task N1</h3>
-    <p>Введи число в поле и получи его квадрат</p>
-    <div class="row_task_1">
-        <input id="input_3">
-        <button onclick="squareNumber()">Число в квадрате!</button>
+    <div class="task4">
+        <h3>Задание N4</h3>
+        <div class="square"></div>
+        <button type="button" class="btn btn-dark">Квадрат красный & синий</button>
     </div>
+    <br>
 
-    <h3>Task N2</h3>
-    <p>Нажми на кнопку и поменяй значения в полях между собой</p>
-    <div class="row_task_1">
-        <input id="input_4">
-        <input id="input_5">
-        <button onclick="replaceInput()">Поменяй</button>
+    <div class="task5">
+        <h3>Задание N5</h3>
+        <button type="button" class="btn btn-dark">Список из 10 li</button>
     </div>
+    <br>
 
-    <h3>Task N3</h3>
-    <p>Поле №1</p>
-    <input id="input_6">
-    <button onclick="btn_6()">Блок поля №2</button><br />
-    <p>Поле №2</p>
-    <input id="input_7">
-    <button onclick="btn_7()">Блок поля №1</button>
-
-    <h3>Task N4</h3>
-    <div id="square">
-        <h2 id="heading"></h2>
+    <div class="task6">
+        <h3>Задание N6</h3>
+        <h6>При нажатии на кнопку данный абзац будет: Скрываться & Показываться</h6>
+        <button type="button" class="btn btn-dark">Скрыть & Показать абзац</button>
     </div>
+    <br>
 
-    <h3>Task N5</h3>
-    <div class="square_2">
-        <img id="imgTask5" src="/image/img_1.png">
+    <div class="task7">
+        <h3>Задание N7</h3>
+        <h6>При нажатии на кнопки размер шрифта данного абзаца будет меняться</h6>
+        <button type="button" class="btn btn-dark">Шрифт 13пт</button>
+        <button type="button" class="btn btn-info">Шрифт 33пт</button>
     </div>
-    <span>Создай анимацию нажимая кнопку</span>
-    <button id="btnTask5">Анимация</button>
+    <br>
 
-    <h3>Task N6</h3>
-    <p>Добавьте заметку в список дел</p>
-    <input id="inputTask6" placeholder="Создайте заметку">
-    <button id="btnTask6">добавить</button>
-    <ul id="ulTask6"></ul>
+    <div class="task8">
+        <h3>Задание N8</h3>
+        <img src="/image/1.png">
+    </div>
+    <br>
 
-    <h3>Task N7</h3>
-    <input id="inputTask7">
-    <button id="btnTask7">+</button>
+    <div class="task9">
+        <h3>Задание N9</h3>
+        <div class="default"><span>Привет</span></div>
+        <button type="button" class="btn btn-dark">Измени стиль блока</button>
+    </div>
+    <br>
 
-    <h3>Task N8</h3>
-    <button id="btnTask8">Стереть</button>
-    <ol>
-        <li>Поле</li>
-        <li>Поле</li>
-        <li>Поле</li>
-    </ol>
+    <div class="task10">
+        <h3>Задание N10</h3>
+        <span>Аналог задания №9</span>
+    </div>
+    <br>
 
-    <h3>Task N9</h3>
-    <ul id="ulTask9">
-        <li>Пункт 1</li>
-        <li>Пункт 2</li>
-        <li>Пункт 3</li>
-        <li>Пункт 4</li>
-        <li>Пункт 5</li>
-        <li>Пункт 6</li>
-    </ul>
+    <h3>Задание N11</h3>
+    <div class="task11">
+        <select class="form-select" aria-label="Default select example">
+            <option selected>Выберете цвет для абзаца ниже</option>
+            <option value="1">red</option>
+            <option value="2">blue</option>
+            <option value="3">green</option>
+        </select>
+        <button type="button" class="btn btn-dark">Цвет абзаца</button>
+    </div>
+    <p id="p-text-color">Цвет этого абзаца изменится на цвет из списка после нажатия кнопки</p>
+    <br>
 
+    <h3>Задание N12</h3>
+    <div class="task12">
+        <input id="input1Task12" type="text" placeholder="Введите число">
+        <input id="input2Task12" type="text" placeholder="Введите число">
+        <button type="button" class="btn btn-dark">Сравни числа</button>
+    </div>
+    <br>
+
+    <div class="task13">
+        <h3>Задание N13</h3>
+        <p id="counting">0</p>
+        <button type="button" class="btn btn-dark">Счет до 10</button>
+    </div>
+    <br>
+
+    <div class="task14">
+        <h3>Задание N14</h3>
+        <button type="button" class="btn btn-dark">Создать нумерованный список ul</button>
+    </div>
+    <br>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
     <script src="script.js"></script>
 </body>
 </html>
